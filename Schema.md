@@ -6,6 +6,7 @@
 | Id          | Integer  | not null, unique |
 | Title       | String   | not null         |
 | Description | Text     | not null         |
+| Price       | Float    | not null, > 0    |
 | created_at  | datetime | not null         |
 | updated_at  | datetime | not null         |
 
