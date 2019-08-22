@@ -15,6 +15,7 @@
 
 
 
+
 ### Users
 
 | Field_name | Type     | Constraints      |
@@ -22,12 +23,14 @@
 | Id         | Integer  | not null, unique |
 | Name       | String   | not null         |
 | Address    | String   | not null         |
+| subscribes | Boolean  | default=false    |
 | created_at | datetime | not null         |
 | updated_at | datetime | not null         |
 
 #### Associations
 * has many: transactions
 * has many: reviews
+* has_many: search tags
 
 
 
@@ -57,3 +60,18 @@
 #### Associations
 * has one: user
 * has_one: listing
+
+### Tags
+| Field_name | Type     | Constraints      |
+|------------|----------|------------------|
+| Id         | Integer  | not null, unique |
+| Name       | Integer  | not null         |
+
+###ListingTags
+| Field_name | Type     | Constraints      |
+|------------|----------|------------------|
+| Id         | Integer  | not null, unique |
+| Tag_id     | Integer  | not null         |
+| Listing_id | Integer  | not null         |
+
+
