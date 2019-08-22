@@ -62,12 +62,14 @@
 * has_one: listing
 
 ### Tags
+
 | Field_name | Type     | Constraints      |
 |------------|----------|------------------|
 | Id         | Integer  | not null, unique |
 | Name       | Integer  | not null         |
 
 ###ListingTags
+
 | Field_name | Type     | Constraints      |
 |------------|----------|------------------|
 | Id         | Integer  | not null, unique |
