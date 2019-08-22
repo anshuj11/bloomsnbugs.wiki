@@ -1,1 +1,3 @@
-Welcome to the Bloomsandbugs wiki!
+Info for Blooms And Bugs Project
+ 
+[Database Schema](https://github.com/anshuj11/Bloomsandbugs/wiki/Schema)
