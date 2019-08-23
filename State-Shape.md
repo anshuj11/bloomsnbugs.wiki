@@ -30,6 +30,7 @@
                 Name: "Jennifer Wren",
                 Address: "510 Willow Ln, Newark, CA 95051",
                 Subcribes: True,
+I               IsOwner: False,
                 authored_reviews: [1],
                 transactions: [1]
             }
@@ -38,6 +39,7 @@
                 Name: "Andrea Conelly",
                 Address: "2 Ceaser Dr, Bloomfield, IA 52537",
                 Subscribes: False,
+                IsOwner: False,
                 authored_reviews: [],
                 transactions: []
             }
