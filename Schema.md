@@ -25,6 +25,7 @@
 | Name       | String   | not null         |
 | Address    | String   | not null         |
 | subscribes | Boolean  | default=false    |
+| IsOwner    | Boolean  | default=false    |
 | created_at | datetime | not null         |
 | updated_at | datetime | not null         |
 
