@@ -30,7 +30,7 @@
                 Name: "Jennifer Wren",
                 Address: "510 Willow Ln, Newark, CA 95051",
                 Subcribes: True,
-I               IsOwner: False,
+                IsOwner: False,
                 authored_reviews: [1],
                 transactions: [1]
             }
