@@ -22,12 +22,16 @@
 | Field_name | Type     | Constraints      |
 |------------|----------|------------------|
 | Id         | Integer  | not null, unique |
+| Email      | String   | not null, unique |
 | Name       | String   | not null         |
 | Address    | String   | not null         |
 | subscribes | Boolean  | default=false    |
 | IsOwner    | Boolean  | default=false    |
+| password_d | String   | not null         |
+| session_tkn| String   | not null         |
 | created_at | datetime | not null         |
 | updated_at | datetime | not null         |
+
 
 #### Associations
 * has many: transactions
@@ -47,6 +51,7 @@
 
 #### Associations
 * has one: user
+* has many: listings
 
 ### Reviews
 
@@ -70,7 +75,7 @@
 | Id         | Integer  | not null, unique |
 | Name       | Integer  | not null         |
 
-###ListingTags
+### ListingTags
 
 | Field_name | Type     | Constraints      |
 |------------|----------|------------------|
@@ -79,3 +84,10 @@
 | Listing_id | Integer  | not null         |
 
 
+### TransactionListings
+
+| Field_name | Type     | Constraints      |
+|------------|----------|------------------|
+| Id         | Integer  | not null, unique |
+| Txn_id     | Integer  | not null         |
+| Listing_id | Integer  | not null         |
